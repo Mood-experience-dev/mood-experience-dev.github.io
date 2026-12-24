@@ -59,6 +59,7 @@ footer a{color:#5eead4;margin:0 8px}
 /* Hidden until real ad slot IDs are added */
 .ad-slot{display:none!important}
 .wrap{grid-template-columns:minmax(0,1fr)}
+.guide{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}.guide h3{margin:0 0 6px;font-size:1.05rem}.guide p{margin:0 0 10px;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -95,6 +96,12 @@ footer a{color:#5eead4;margin:0 8px}
       <h2>Word counter</h2><p class="d">Count words, characters, sentences and reading time.</p>
       <textarea id="w-in" placeholder="Paste or type your text here"></textarea>
       <div class="stats" id="w-out"></div>
+      <div class="guide">
+        <h3>How to use the word counter</h3>
+        <p>Type or paste your text into the box. The counts update as you type.</p>
+        <p>Use it to check an essay, a social media post or a job application against a length limit. Check whether your limit is in words or characters.</p>
+        <p>Reading time assumes about 200 words per minute, rounded up. Dense or technical writing usually takes longer. The sentence count is an estimate based on full stops, question marks and exclamation marks, so abbreviations can raise it.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-case">
@@ -104,6 +111,11 @@ footer a{color:#5eead4;margin:0 8px}
         <button class="b" data-c="up">UPPERCASE</button><button class="b" data-c="low">lowercase</button>
         <button class="b" data-c="title">Title Case</button><button class="b" data-c="sent">Sentence case</button>
         <button class="b g" data-copy="c-in">Copy text</button>
+      </div>
+      <div class="guide">
+        <h3>How to use the case converter</h3>
+        <p>Paste your text, then choose a style. UPPERCASE and lowercase change every letter. Title Case capitalises the first letter of each word. Sentence case capitalises the start of each sentence.</p>
+        <p>This helps when text was typed with Caps Lock on. Check names and the word “I” after using Sentence case, because it lowercases them. Title Case also capitalises small words such as “and” or “of”.</p>
       </div>
     </section>
 
@@ -117,6 +129,11 @@ footer a{color:#5eead4;margin:0 8px}
       </div>
       <div class="out" id="p-out"></div>
       <div class="btns"><button class="b" id="p-go">Generate new</button><button class="b g" data-copy="p-out">Copy password</button></div>
+      <div class="guide">
+        <h3>How to make a strong password</h3>
+        <p>Choose a length, pick the character types, then copy the result. Passwords are created in your browser using its secure random number generator.</p>
+        <p>Longer passwords are harder to guess, so use at least 16 characters where a site allows it. Use a different password for every account and keep them in a password manager. Turn on two-factor authentication for important accounts such as email and banking.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-pct">
@@ -127,6 +144,12 @@ footer a{color:#5eead4;margin:0 8px}
       <div class="out" id="bo"></div>
       <label>Change from <input type="number" id="c1" style="width:110px;display:inline-block"> to <input type="number" id="c2" style="width:110px;display:inline-block"></label>
       <div class="out" id="co"></div>
+      <div class="guide">
+        <h3>Percentage formulas</h3>
+        <p>A percentage of a number: number × percent ÷ 100. For example, 15% of 200 is 30.</p>
+        <p>What percent one number is of another: part ÷ whole × 100. For example, 30 is 15% of 200.</p>
+        <p>Percentage change: (new − old) ÷ old × 100. A price rising from 80 to 100 is a 25% increase, but falling from 100 back to 80 is a 20% decrease, because the starting value differs.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-unit">
@@ -139,12 +162,22 @@ footer a{color:#5eead4;margin:0 8px}
         <div><label for="u-t">To</label><select id="u-t"></select></div>
       </div>
       <div class="out" id="u-out"></div>
+      <div class="guide">
+        <h3>How to convert units</h3>
+        <p>Choose length, weight or temperature, enter a value, then pick the units to convert from and to.</p>
+        <p>Useful figures: 1 inch is exactly 2.54 centimetres, 1 mile is about 1.609 kilometres and 1 pound is about 0.454 kilograms. To turn Celsius into Fahrenheit, multiply by 9, divide by 5 and add 32.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-age">
       <h2>Age calculator</h2><p class="d">Find exact age in years, months and days.</p>
       <label for="g-d">Date of birth</label><input type="date" id="g-d">
       <div class="out" id="g-out">Choose a date of birth.</div>
+      <div class="guide">
+        <h3>How age is calculated</h3>
+        <p>Pick a date of birth to see the age today in years, months and days, based on your device’s date.</p>
+        <p>The calculator counts complete months first, then the remaining days. When a month is too short for the birth day, such as the 31st in April, it uses the last day of that month. Official bodies may apply their own rules, especially for 29 February birthdays.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-json">
@@ -152,6 +185,11 @@ footer a{color:#5eead4;margin:0 8px}
       <textarea id="j-in" placeholder='{"name":"BenchKit","free":true}'></textarea>
       <div class="btns"><button class="b" id="j-fmt">Beautify</button><button class="b" id="j-min">Minify</button><button class="b g" data-copy="j-in">Copy</button></div>
       <div class="out" id="j-out">Result appears here.</div>
+      <div class="guide">
+        <h3>What the JSON formatter does</h3>
+        <p>JSON is a common text format for exchanging data between apps. Beautify adds indentation so it is easy to read. Minify removes extra spaces to make it smaller.</p>
+        <p>Common causes of errors are trailing commas, single quotes instead of double quotes, keys without quotes and comments, none of which standard JSON allows. Very large whole numbers can lose precision when reformatted.</p>
+      </div>
     </section>
 
     <section class="card tool" id="t-b64">
@@ -159,6 +197,11 @@ footer a{color:#5eead4;margin:0 8px}
       <textarea id="b-in" placeholder="Enter text or Base64"></textarea>
       <div class="btns"><button class="b" id="b-enc">Encode</button><button class="b" id="b-dec">Decode</button><button class="b g" data-copy="b-out">Copy result</button></div>
       <div class="out" id="b-out">Result appears here.</div>
+      <div class="guide">
+        <h3>About Base64</h3>
+        <p>Base64 represents data using letters, numbers and a few symbols, so it can travel through systems that expect plain text, such as email or data links.</p>
+        <p>It is not encryption: anyone can decode it, so never use it to protect passwords or private information. Encoded text is about a third longer than the original.</p>
+      </div>
     </section>
 
     <!-- AD SLOT 3: In-content -->
