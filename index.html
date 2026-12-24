@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BenchKit – Free Online Utility Tools</title>
+<meta name="description" content="Free online tools: word counter, case converter, password generator, percentage calculator, unit converter, age calculator, JSON formatter and Base64.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+
+<!-- Sauya ca-pub-XXXXXXXXXXXXXXXX da ainihin Publisher ID din AdSense dinku -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+<style>
+:root{--bg:#e8edef;--paper:#fff;--ink:#14232b;--mute:#5b6b73;--line:#c9d3d8;--acc:#0f766e;--accd:#0b5953;--r:10px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.logo b{color:#5eead4}
+header span{color:#9fb3bc;font-size:.9rem}
+.wrap{max-width:1240px;margin:0 auto;padding:16px;display:grid;grid-template-columns:160px minmax(0,1fr) 160px;gap:16px}
+main{min-width:0}
+.ad-slot{min-height:90px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ad-top{margin:16px auto 0;max-width:1208px;width:calc(100% - 32px)}
+.ad-side{min-height:600px;position:sticky;top:12px;align-self:start}
+.ad-mid{min-height:100px;margin:16px 0}
+.ad-foot{margin:0 auto 16px;max-width:1208px;width:calc(100% - 32px)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+nav button{font:inherit;font-weight:600;font-size:.9rem;padding:8px 13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;cursor:pointer}
+nav button:hover{border-color:var(--acc)}
+nav button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #5eead4;outline-offset:2px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.tool{display:none}.tool.on{display:block}
+h1{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;margin:0 0 4px;letter-spacing:-.02em}
+h2{font-size:1.3rem;margin:0 0 4px}
+p.d{margin:0 0 16px;color:var(--mute)}
+label{display:block;font-weight:600;font-size:.88rem;margin:10px 0 4px}
+input,select,textarea{font:inherit;width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:170px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.b{font:inherit;font-weight:600;padding:9px 15px;border:0;border-radius:8px;background:var(--acc);color:#fff;cursor:pointer}
+.b:hover{background:var(--accd)}
+.b.g{background:#e3eaed;color:var(--ink)}.b.g:hover{background:#d2dce1}
+.out{margin-top:14px;padding:14px;background:#f1f6f7;border-radius:8px;font-weight:600;word-break:break-all;min-height:48px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:12px}
+.stats div{background:#f1f6f7;border-radius:8px;padding:10px}
+.stats strong{display:block;font-size:1.5rem;line-height:1.1}
+.stats small{color:var(--mute)}
+.err{color:#b42318}
+.chk{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.chk label{display:flex;align-items:center;gap:6px;font-weight:400;margin:0}
+.chk input{width:auto}
+footer{background:var(--ink);color:#9fb3bc;padding:20px;text-align:center;font-size:.9rem}
+footer a{color:#5eead4;margin:0 8px}
+@media(max-width:1000px){.wrap{grid-template-columns:minmax(0,1fr)}.ad-side{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Bench<b>Kit</b></div>
+  <span>Free online tools. No sign-up.</span>
+</header>
+
+<!-- AD SLOT 1: Top banner -->
+<div class="ad-slot ad-top" id="ad-top">
+  <ins class="adsbygoogle"
+       style="display:block;width:100%"
+       data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+       data-ad-slot="1111111111"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+</div>
+
+<div class="wrap">
+  <!-- AD SLOT 2: Left sidebar -->
+  <aside class="ad-slot ad-side" id="ad-left">
+    <ins class="adsbygoogle"
+         style="display:inline-block;width:160px;height:600px"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="2222222222"></ins>
+  </aside>
+
+  <main>
+    <h1>Everyday tools, one click away</h1>
+    <p class="d">Pick a tool below. Everything runs in your browser, so your text never leaves your device.</p>
+    <nav role="tablist" id="tabs"></nav>
+
+    <section class="card tool on" id="t-words">
+      <h2>Word counter</h2><p class="d">Count words, characters, sentences and reading time.</p>
+      <textarea id="w-in" placeholder="Paste or type your text here"></textarea>
+      <div class="stats" id="w-out"></div>
+    </section>
+
+    <section class="card tool" id="t-case">
+      <h2>Case converter</h2><p class="d">Change the capitalization of any text.</p>
+      <textarea id="c-in" placeholder="Paste or type your text here"></textarea>
+      <div class="btns">
+        <button class="b" data-c="up">UPPERCASE</button><button class="b" data-c="low">lowercase</button>
+        <button class="b" data-c="title">Title Case</button><button class="b" data-c="sent">Sentence case</button>
+        <button class="b g" data-copy="c-in">Copy text</button>
+      </div>
+    </section>
+
+    <section class="card tool" id="t-pass">
+      <h2>Password generator</h2><p class="d">Create a strong random password.</p>
+      <label for="p-len">Length: <span id="p-lv">16</span></label>
+      <input type="range" id="p-len" min="8" max="64" value="16">
+      <div class="chk">
+        <label><input type="checkbox" id="p-u" checked> A–Z</label><label><input type="checkbox" id="p-l" checked> a–z</label>
+        <label><input type="checkbox" id="p-n" checked> 0–9</label><label><input type="checkbox" id="p-s" checked> Symbols</label>
+      </div>
+      <div class="out" id="p-out"></div>
+      <div class="btns"><button class="b" id="p-go">Generate new</button><button class="b g" data-copy="p-out">Copy password</button></div>
+    </section>
+
+    <section class="card tool" id="t-pct">
+      <h2>Percentage calculator</h2><p class="d">Three common percentage questions.</p>
+      <label>What is <input type="number" id="a1" style="width:90px;display:inline-block"> % of <input type="number" id="a2" style="width:110px;display:inline-block"> ?</label>
+      <div class="out" id="ao"></div>
+      <label><input type="number" id="b1" style="width:110px;display:inline-block"> is what % of <input type="number" id="b2" style="width:110px;display:inline-block"> ?</label>
+      <div class="out" id="bo"></div>
+      <label>Change from <input type="number" id="c1" style="width:110px;display:inline-block"> to <input type="number" id="c2" style="width:110px;display:inline-block"></label>
+      <div class="out" id="co"></div>
+    </section>
+
+    <section class="card tool" id="t-unit">
+      <h2>Unit converter</h2><p class="d">Length, weight and temperature.</p>
+      <label for="u-cat">Type</label>
+      <select id="u-cat"><option value="len">Length</option><option value="wt">Weight</option><option value="tmp">Temperature</option></select>
+      <div class="row">
+        <div><label for="u-v">Value</label><input type="number" id="u-v" value="1"></div>
+        <div><label for="u-f">From</label><select id="u-f"></select></div>
+        <div><label for="u-t">To</label><select id="u-t"></select></div>
+      </div>
+      <div class="out" id="u-out"></div>
+    </section>
+
+    <section class="card tool" id="t-age">
+      <h2>Age calculator</h2><p class="d">Find exact age in years, months and days.</p>
+      <label for="g-d">Date of birth</label><input type="date" id="g-d">
+      <div class="out" id="g-out">Choose a date of birth.</div>
+    </section>
+
+    <section class="card tool" id="t-json">
+      <h2>JSON formatter</h2><p class="d">Validate, beautify or minify JSON.</p>
+      <textarea id="j-in" placeholder='{"name":"BenchKit","free":true}'></textarea>
+      <div class="btns"><button class="b" id="j-fmt">Beautify</button><button class="b" id="j-min">Minify</button><button class="b g" data-copy="j-in">Copy</button></div>
+      <div class="out" id="j-out">Result appears here.</div>
+    </section>
+
+    <section class="card tool" id="t-b64">
+      <h2>Base64 encode / decode</h2><p class="d">Convert text to Base64 and back (UTF-8 safe).</p>
+      <textarea id="b-in" placeholder="Enter text or Base64"></textarea>
+      <div class="btns"><button class="b" id="b-enc">Encode</button><button class="b" id="b-dec">Decode</button><button class="b g" data-copy="b-out">Copy result</button></div>
+      <div class="out" id="b-out">Result appears here.</div>
+    </section>
+
+    <!-- AD SLOT 3: In-content -->
+    <div class="ad-slot ad-mid" id="ad-mid">
+      <ins class="adsbygoogle"
+           style="display:block;width:100%"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+           data-ad-slot="3333333333"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+    </div>
+
+    <section class="card">
+      <h2>About BenchKit</h2>
+      <p class="d" style="margin:0">BenchKit is a free set of small tools for writing, math and everyday tasks. The tools run directly in your browser: count words, change text case, generate passwords, work out percentages and ages, convert units, format JSON and encode Base64. No account is needed, and the text you type into the tools is not sent to us.</p>
+    </section>
+  </main>
+
+  <!-- AD SLOT 4: Right sidebar -->
+  <aside class="ad-slot ad-side" id="ad-right">
+    <ins class="adsbygoogle"
+         style="display:inline-block;width:160px;height:600px"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+         data-ad-slot="4444444444"></ins>
+  </aside>
+</div>
+
+<!-- AD SLOT 5: Footer banner -->
+<div class="ad-slot ad-foot" id="ad-foot">
+  <ins class="adsbygoogle"
+       style="display:block;width:100%"
+       data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
+       data-ad-slot="5555555555"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+</div>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <div style="margin-top:8px">© 2026 BenchKit. All rights reserved.</div>
+</footer>
+
+<script>
+// Push AdSense units safely
+document.querySelectorAll("ins.adsbygoogle").forEach(()=>{try{(adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}});
+
+const $=id=>document.getElementById(id);
+const tools=[["words","Word counter"],["case","Case converter"],["pass","Password"],["pct","Percentage"],["unit","Units"],["age","Age"],["json","JSON"],["b64","Base64"]];
+const tabs=$("tabs");
+tools.forEach(([k,n],i)=>{const b=document.createElement("button");b.textContent=n;b.setAttribute("role","tab");b.setAttribute("aria-selected",i==0);b.onclick=()=>show(k);b.dataset.k=k;tabs.appendChild(b)});
+function show(k){document.querySelectorAll(".tool").forEach(e=>e.classList.toggle("on",e.id=="t-"+k));tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.k==k));if(location.hash!="#"+k)history.replaceState(null,"","#"+k)}
+if(tools.some(t=>"#"+t[0]==location.hash))show(location.hash.slice(1));
+
+// copy buttons
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{const e=$(b.dataset.copy);const t=e.value??e.textContent;const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent="Copied"}catch{b.textContent="Press Ctrl+C"}setTimeout(()=>b.textContent=o,1400)});
+
+// word counter
+function wc(){const t=$("w-in").value;const w=t.trim()?t.trim().split(/\s+/).length:0;const s=(t.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[]).filter(x=>x.trim()).length;
+const d=[[w,"Words"],[t.length,"Characters"],[t.replace(/\s/g,"").length,"No spaces"],[s,"Sentences"],[Math.max(w?1:0,Math.ceil(w/200)),"Min. to read"]];
+$("w-out").innerHTML=d.map(x=>`<div><strong>${x[0]}</strong><small>${x[1]}</small></div>`).join("")}
+$("w-in").oninput=wc;wc();
+
+// case
+document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{const e=$("c-in"),v=e.value,m=b.dataset.c;
+e.value=m=="up"?v.toUpperCase():m=="low"?v.toLowerCase():m=="title"?v.toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase()):v.toLowerCase().replace(/(^\s*|[.!?]\s+)([a-z])/g,(a,p,c)=>p+c.toUpperCase())});
+
+// password
+function gen(){const sets=[["p-u","ABCDEFGHIJKLMNOPQRSTUVWXYZ"],["p-l","abcdefghijklmnopqrstuvwxyz"],["p-n","0123456789"],["p-s","!@#$%^&*()-_=+[]{};:,.?"]].filter(s=>$(s[0]).checked).map(s=>s[1]);
+if(!sets.length){$("p-out").textContent="Select at least one character type.";return}
+const all=sets.join(""),n=+$("p-len").value;
+const rnd=max=>{const u=new Uint32Array(1),lim=4294967296-(4294967296%max);do{crypto.getRandomValues(u)}while(u[0]>=lim);return u[0]%max};
+let a=sets.map(s=>s[rnd(s.length)]);while(a.length<n)a.push(all[rnd(all.length)]);
+for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}
+$("p-out").textContent=a.join("")}
+$("p-go").onclick=gen;$("p-len").oninput=()=>{$("p-lv").textContent=$("p-len").value;gen()};
+["p-u","p-l","p-n","p-s"].forEach(i=>$(i).onchange=gen);gen();
+
+// percentage
+const f=x=>isFinite(x)?+x.toFixed(4):"—";
+function pc(){const a1=+$("a1").value,a2=+$("a2").value,b1=+$("b1").value,b2=+$("b2").value,c1=+$("c1").value,c2=+$("c2").value;
+$("ao").textContent=$("a1").value&&$("a2").value?f(a1/100*a2):"";
+$("bo").textContent=$("b1").value&&$("b2").value?f(b1/b2*100)+" %":"";
+$("co").textContent=$("c1").value&&$("c2").value?(c2>=c1?"Increase of ":"Decrease of ")+f(Math.abs((c2-c1)/c1*100))+" %":""}
+["a1","a2","b1","b2","c1","c2"].forEach(i=>$(i).oninput=pc);
+
+// units
+const U={len:{Meter:1,Kilometer:1000,Centimeter:.01,Millimeter:.001,Mile:1609.344,Yard:.9144,Foot:.3048,Inch:.0254},
+wt:{Kilogram:1,Gram:.001,Milligram:1e-6,Tonne:1000,Pound:.45359237,Ounce:.028349523},tmp:{Celsius:1,Fahrenheit:1,Kelvin:1}};
+function fill(){const c=$("u-cat").value,o=Object.keys(U[c]).map(k=>`<option>${k}</option>`).join("");$("u-f").innerHTML=o;$("u-t").innerHTML=o;$("u-t").selectedIndex=1;uc()}
+function uc(){const c=$("u-cat").value,v=+$("u-v").value,a=$("u-f").value,b=$("u-t").value;let r;
+if(c=="tmp"){const k=a=="Celsius"?v+273.15:a=="Fahrenheit"?(v-32)*5/9+273.15:v;r=b=="Celsius"?k-273.15:b=="Fahrenheit"?(k-273.15)*9/5+32:k}
+else r=v*U[c][a]/U[c][b];$("u-out").textContent=`${v} ${a} = ${f(r)} ${b}`}
+$("u-cat").onchange=fill;["u-v","u-f","u-t"].forEach(i=>$(i).oninput=uc);fill();
+
+// age
+function age(b,n){let m=(n.getFullYear()-b.getFullYear())*12+n.getMonth()-b.getMonth();
+const at=k=>{const last=new Date(b.getFullYear(),b.getMonth()+k+1,0).getDate();return new Date(b.getFullYear(),b.getMonth()+k,Math.min(b.getDate(),last))};
+if(at(m)>n)m--;const d=Math.round((n-at(m))/864e5);return [Math.floor(m/12),m%12,d]}
+$("g-d").oninput=()=>{const v=$("g-d").value;if(!v)return;const [Y,M,D]=v.split("-").map(Number),b=new Date(Y,M-1,D),now=new Date(),n=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+if(b>n){$("g-out").textContent="Date is in the future.";return}
+const [y,m,d]=age(b,n);$("g-out").textContent=`${y} years, ${m} months, ${d} days`};
+
+// json
+function js(ind){const o=$("j-out");try{const p=JSON.parse($("j-in").value);$("j-in").value=JSON.stringify(p,null,ind);o.className="out";o.textContent="Valid JSON."}catch(e){o.className="out err";o.textContent="Invalid JSON: "+e.message}}
+$("j-fmt").onclick=()=>js(2);$("j-min").onclick=()=>js(0);
+
+// base64
+const bo=$("b-out");
+$("b-enc").onclick=()=>{try{const by=new TextEncoder().encode($("b-in").value);bo.className="out";bo.textContent=btoa(String.fromCharCode(...by))}catch(e){bo.className="out err";bo.textContent="Could not encode."}};
+$("b-dec").onclick=()=>{try{const s=atob($("b-in").value.trim());bo.className="out";bo.textContent=new TextDecoder().decode(Uint8Array.from(s,c=>c.charCodeAt(0)))}catch(e){bo.className="out err";bo.textContent="Not valid Base64."}};
+</script>
+</body>
+</html>
